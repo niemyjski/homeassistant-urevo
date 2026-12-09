@@ -59,6 +59,7 @@ Choose one installation method; do not combine HACS management with installer up
 
 After installation, restart Home Assistant when convenient, then confirm Bluetooth
 discovery or select **Settings → Devices & services → Add integration → UREVO Local**.
+You can also [Open setup in My Home Assistant](https://my.home-assistant.io/redirect/config_flow_start/?domain=urevo_local).
 Power on the pad without starting its belt and close the phone app if discovery or
 connection fails. Setup subscribes to telemetry and never writes motor commands.
 
